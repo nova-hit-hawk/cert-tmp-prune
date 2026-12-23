@@ -1,0 +1,1 @@
+Reads JSON lines of temporary TLS cert paths, compares stale entries against current disk state, and prints a unified diff using only POSIX shell tools.
